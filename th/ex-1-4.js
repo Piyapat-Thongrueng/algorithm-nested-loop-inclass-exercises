@@ -14,6 +14,17 @@ const studentsInfo = [
   { name: "Ethan", age: 13, classNumber: 7, favoriteSubject: "Art" },
 ];
 
+function showStudentsData(studentInfo) {
+  let result = "";
+  for (let i = 0; i < studentInfo.length; i++) {
+    for (key in studentInfo[i]) {
+      result += `${key}: ${studentInfo[i][key]}` + "\n";
+    }
+    result += `-------------------\n`
+  }
+  return result;
+}
+
 console.log(showStudentsData(studentsInfo));
 
 /*

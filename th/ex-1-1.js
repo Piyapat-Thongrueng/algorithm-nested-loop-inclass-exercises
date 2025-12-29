@@ -14,4 +14,14 @@ const matrix = [
   [55, 66],
 ];
 
+function multiplyByTwo(matrix) {
+  let result = [];
+  for(let i = 0; i < matrix.length; i++) {
+    for(let j = 0; j < matrix[i].length; j++) {
+      result.push(matrix[i][j] * 2)
+    }
+  }
+  return result;
+}
+
 console.log(multiplyByTwo(matrix)); // [ 22, 44, 66, 88, 110, 132 ]

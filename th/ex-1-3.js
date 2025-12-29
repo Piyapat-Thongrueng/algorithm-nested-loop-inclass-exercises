@@ -8,7 +8,22 @@
 
 // Start coding here
 
-console.log(generatePattern(3)); 
+function generatePattern(size) {
+  let result = "";
+
+  for (let i = size; i >= 1; i--) {
+    for (let j = 1; j <= i; j++) {
+      result += "* ";
+    }
+    if (i > 1) {
+      result += "\n";
+    }
+  }
+
+  return result;
+}
+
+console.log(generatePattern(3));
 
 /* 
 
@@ -16,10 +31,9 @@ console.log(generatePattern(3));
 * * 
 *  
 
-*/ 
+*/
 
-
-console.log(generatePattern(5)); 
+console.log(generatePattern(5));
 
 /*
 

@@ -14,4 +14,15 @@ const matrix = [
   [20, 15, 13],
 ];
 
+function sumAllValues(matrix) {
+  let sum = 0;
+  for (let i = 0; i < matrix.length; i++) {
+    console.log(matrix[i]);
+    for (let j = 0; j < matrix[i].length; j++) {
+      sum += matrix[i][j];
+    }
+  }
+  return sum;
+}
+
 console.log(sumAllValues(matrix)); // 160
